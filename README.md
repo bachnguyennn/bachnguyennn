@@ -12,7 +12,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=bachnguyennn&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-about?username=bachnguyennn&mode=dark&v=2026-11-11" width="100%" alt="About Bach Nguyen: I'm a Mathematics and Computer Science student at Ontario Tech University. I love building Machine learning model and AI applications" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=bachnguyennn&mode=dark&v=2026-11-11" width="100%" alt="About Bach Nguyen: I'm a Mathematics and Computer Science student at Ontario Tech University. I build Data" />
 </picture>
 
 ### Up close
